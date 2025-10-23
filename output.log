@@ -1,0 +1,5 @@
+Timestamp:2025-10-17 18:19:49,905 - Level:INFO - Pid:5676 - Module:poll_controller - LineNo:16 - Msg:inside poll controller
+Timestamp:2025-10-17 18:19:56,252 - Level:INFO - Pid:3800 - Module:poll_controller - LineNo:16 - Msg:inside poll controller
+Timestamp:2025-10-17 18:19:56,697 - Level:INFO - Pid:10600 - Module:poll_controller - LineNo:16 - Msg:inside poll controller
+Timestamp:2025-10-17 18:20:01,279 - Level:INFO - Pid:10600 - Module:poll_controller - LineNo:40 - Msg:[2025-10-17T18:20:01.279055] ENTER: submit_application() - applicant=sudha
+Timestamp:2025-10-17 18:20:01,280 - Level:INFO - Pid:10600 - Module:poll_controller - LineNo:50 - Msg:[2025-10-17T18:20:01.280113] EXIT: submit_application() - task_id=0247230d-1955-40bb-994b-77ba0a1d82a1

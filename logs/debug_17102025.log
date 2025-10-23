@@ -1,0 +1,51 @@
+Timestamp:2025-10-17 18:27:24,509 - Level:INFO - Pid:22804 - Module:poll_controller - LineNo:117 - Msg:[2025-10-17T18:27:24.509954] ENTER: list_applications() - filter_status=None, limit=50
+Timestamp:2025-10-17 18:27:24,509 - Level:INFO - Pid:22804 - Module:poll_controller - LineNo:134 - Msg:[2025-10-17T18:27:24.509954] EXIT: list_applications() - returned 1 tasks
+Timestamp:2025-10-17 18:53:54,431 - Level:INFO - Pid:3176 - Module:models - LineNo:61 - Msg:Validating loan amount: 10000.0
+Timestamp:2025-10-17 18:53:54,432 - Level:INFO - Pid:3176 - Module:models - LineNo:66 - Msg:Loan amount validated successfully: 10000.0
+Timestamp:2025-10-17 18:53:54,432 - Level:INFO - Pid:3176 - Module:models - LineNo:50 - Msg:Validating loan_type field
+Timestamp:2025-10-17 18:53:54,432 - Level:INFO - Pid:3176 - Module:models - LineNo:52 - Msg:Normalized loan_type: 'personal'
+Timestamp:2025-10-17 18:53:54,433 - Level:INFO - Pid:3176 - Module:poll_controller - LineNo:37 - Msg:[2025-10-17T18:53:54.433075] ENTER: submit_application() - applicant=John Doe
+Timestamp:2025-10-17 18:53:54,433 - Level:INFO - Pid:3176 - Module:poll_controller - LineNo:47 - Msg:[2025-10-17T18:53:54.433075] EXIT: submit_application() - task_id=6b226d11-f970-4b2c-ab43-762be5bd0af2
+Timestamp:2025-10-17 18:53:54,439 - Level:INFO - Pid:3176 - Module:models - LineNo:61 - Msg:Validating loan amount: 50000.0
+Timestamp:2025-10-17 18:53:54,439 - Level:ERROR - Pid:3176 - Module:models - LineNo:64 - Msg:Validation failed: amount too large (50000.0)
+Timestamp:2025-10-17 18:53:54,440 - Level:INFO - Pid:3176 - Module:models - LineNo:50 - Msg:Validating loan_type field
+Timestamp:2025-10-17 18:53:54,440 - Level:INFO - Pid:3176 - Module:models - LineNo:52 - Msg:Normalized loan_type: 'personal'
+Timestamp:2025-10-17 18:53:54,449 - Level:INFO - Pid:3176 - Module:models - LineNo:61 - Msg:Validating loan amount: 10000.0
+Timestamp:2025-10-17 18:53:54,449 - Level:INFO - Pid:3176 - Module:models - LineNo:66 - Msg:Loan amount validated successfully: 10000.0
+Timestamp:2025-10-17 18:53:54,449 - Level:INFO - Pid:3176 - Module:models - LineNo:50 - Msg:Validating loan_type field
+Timestamp:2025-10-17 18:53:54,450 - Level:INFO - Pid:3176 - Module:models - LineNo:52 - Msg:Normalized loan_type: 'personal'
+Timestamp:2025-10-17 18:53:54,450 - Level:INFO - Pid:3176 - Module:poll_controller - LineNo:37 - Msg:[2025-10-17T18:53:54.450656] ENTER: submit_application() - applicant=Mark Smith
+Timestamp:2025-10-17 18:53:54,450 - Level:ERROR - Pid:3176 - Module:poll_controller - LineNo:43 - Msg:Task queue is full while submitting application
+Timestamp:2025-10-17 19:03:25,281 - Level:INFO - Pid:23032 - Module:models - LineNo:61 - Msg:Validating loan amount: 10000.0
+Timestamp:2025-10-17 19:03:25,281 - Level:INFO - Pid:23032 - Module:models - LineNo:66 - Msg:Loan amount validated successfully: 10000.0
+Timestamp:2025-10-17 19:03:25,282 - Level:INFO - Pid:23032 - Module:models - LineNo:50 - Msg:Validating loan_type field
+Timestamp:2025-10-17 19:03:25,282 - Level:INFO - Pid:23032 - Module:models - LineNo:52 - Msg:Normalized loan_type: 'personal'
+Timestamp:2025-10-17 19:03:25,282 - Level:INFO - Pid:23032 - Module:poll_controller - LineNo:37 - Msg:[2025-10-17T19:03:25.282407] ENTER: submit_application() - applicant=John Doe
+Timestamp:2025-10-17 19:03:25,282 - Level:INFO - Pid:23032 - Module:poll_controller - LineNo:47 - Msg:[2025-10-17T19:03:25.282407] EXIT: submit_application() - task_id=b3e72693-9231-4aea-9b22-1e177bf38928
+Timestamp:2025-10-17 19:03:25,292 - Level:INFO - Pid:23032 - Module:models - LineNo:61 - Msg:Validating loan amount: 50000.0
+Timestamp:2025-10-17 19:03:25,293 - Level:ERROR - Pid:23032 - Module:models - LineNo:64 - Msg:Validation failed: amount too large (50000.0)
+Timestamp:2025-10-17 19:03:25,293 - Level:INFO - Pid:23032 - Module:models - LineNo:50 - Msg:Validating loan_type field
+Timestamp:2025-10-17 19:03:25,293 - Level:INFO - Pid:23032 - Module:models - LineNo:52 - Msg:Normalized loan_type: 'personal'
+Timestamp:2025-10-17 19:03:25,302 - Level:INFO - Pid:23032 - Module:models - LineNo:61 - Msg:Validating loan amount: 10000.0
+Timestamp:2025-10-17 19:03:25,303 - Level:INFO - Pid:23032 - Module:models - LineNo:66 - Msg:Loan amount validated successfully: 10000.0
+Timestamp:2025-10-17 19:03:25,303 - Level:INFO - Pid:23032 - Module:models - LineNo:50 - Msg:Validating loan_type field
+Timestamp:2025-10-17 19:03:25,303 - Level:INFO - Pid:23032 - Module:models - LineNo:52 - Msg:Normalized loan_type: 'personal'
+Timestamp:2025-10-17 19:03:25,304 - Level:INFO - Pid:23032 - Module:poll_controller - LineNo:37 - Msg:[2025-10-17T19:03:25.304946] ENTER: submit_application() - applicant=Mark Smith
+Timestamp:2025-10-17 19:03:25,304 - Level:ERROR - Pid:23032 - Module:poll_controller - LineNo:43 - Msg:Task queue is full while submitting application
+Timestamp:2025-10-17 19:07:20,469 - Level:INFO - Pid:3420 - Module:models - LineNo:61 - Msg:Validating loan amount: 15000.0
+Timestamp:2025-10-17 19:07:20,469 - Level:INFO - Pid:3420 - Module:models - LineNo:66 - Msg:Loan amount validated successfully: 15000.0
+Timestamp:2025-10-17 19:07:20,469 - Level:INFO - Pid:3420 - Module:models - LineNo:50 - Msg:Validating loan_type field
+Timestamp:2025-10-17 19:07:20,469 - Level:INFO - Pid:3420 - Module:models - LineNo:52 - Msg:Normalized loan_type: 'personal'
+Timestamp:2025-10-17 19:07:20,470 - Level:INFO - Pid:3420 - Module:poll_controller - LineNo:37 - Msg:[2025-10-17T19:07:20.469978] ENTER: submit_application() - applicant=sudha
+Timestamp:2025-10-17 19:07:20,470 - Level:INFO - Pid:3420 - Module:storage - LineNo:25 - Msg:Inside Create task module
+Timestamp:2025-10-17 19:07:20,472 - Level:INFO - Pid:3420 - Module:poll_controller - LineNo:47 - Msg:[2025-10-17T19:07:20.472049] EXIT: submit_application() - task_id=a2a43880-9d3b-431c-b367-56493ff74fb9
+Timestamp:2025-10-17 19:55:24,253 - Level:INFO - Pid:18820 - Module:models - LineNo:61 - Msg:Validating loan amount: 15000.0
+Timestamp:2025-10-17 19:55:24,255 - Level:INFO - Pid:18820 - Module:models - LineNo:66 - Msg:Loan amount validated successfully: 15000.0
+Timestamp:2025-10-17 19:55:24,255 - Level:INFO - Pid:18820 - Module:models - LineNo:50 - Msg:Validating loan_type field
+Timestamp:2025-10-17 19:55:24,255 - Level:INFO - Pid:18820 - Module:models - LineNo:52 - Msg:Normalized loan_type: 'personal'
+Timestamp:2025-10-17 19:55:24,255 - Level:INFO - Pid:18820 - Module:poll_controller - LineNo:37 - Msg:[2025-10-17T19:55:24.255276] ENTER: submit_application() - applicant=sudha
+Timestamp:2025-10-17 19:55:24,255 - Level:INFO - Pid:18820 - Module:storage - LineNo:25 - Msg:Inside Create task module
+Timestamp:2025-10-17 19:55:24,259 - Level:INFO - Pid:18820 - Module:poll_controller - LineNo:47 - Msg:[2025-10-17T19:55:24.259012] EXIT: submit_application() - task_id=e3a3fcee-0a11-487d-8dde-c818c2ad80ac
+Timestamp:2025-10-17 19:55:24,468 - Level:INFO - Pid:18820 - Module:worker - LineNo:33 - Msg:Worker cancelled while processing e3a3fcee-0a11-487d-8dde-c818c2ad80ac
+Timestamp:2025-10-17 19:55:30,319 - Level:INFO - Pid:16980 - Module:poll_controller - LineNo:117 - Msg:[2025-10-17T19:55:30.319903] ENTER: list_applications() - filter_status=None, limit=50
+Timestamp:2025-10-17 19:55:30,319 - Level:INFO - Pid:16980 - Module:poll_controller - LineNo:134 - Msg:[2025-10-17T19:55:30.319903] EXIT: list_applications() - returned 0 tasks
